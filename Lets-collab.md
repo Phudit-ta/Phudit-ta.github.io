@@ -48,9 +48,9 @@ id phudit
 
 **ภาพหลักฐานการสร้างบัญชีผู้ใช้งาน**
 
-![SSH Add User 1](image/ssh-adduser1.png)
+![SSH Add User 1](images/ssh-adduser1.png)
 
-![SSH Add User 2](image/ssh-adduser2.png)
+![SSH Add User 2](images/ssh-adduser2.png)
 
 ---
 
@@ -113,19 +113,19 @@ ssh phudit@192.168.100.63
 
 **1. Weerawat Boonwan (PuTTY)**
 
-![SSH Weerawat](image/ssh-weerawat.png)
+![SSH Weerawat](images/ssh-weerawat.png)
 
 **2. Chettha Thanawan (WebSSH - iPadOS)**
 
-![SSH Chettha](image/ssh-chettha.png)
+![SSH Chettha](images/ssh-chettha.png)
 
 **3. Varunyu Kambut (Termius - iOS)**
 
-![SSH Varunyu](image/ssh-varunyu.png)
+![SSH Varunyu](images/ssh-varunyu.png)
 
 **4. Phudit Tantijirapraphakul (xTerminal - iPadOS)**
 
-![SSH Phudit](image/ssh-phudit.png)
+![SSH Phudit](images/ssh-phudit.png)
 
 ---
 
@@ -157,7 +157,7 @@ phudit     pts/3
 
 **ภาพหลักฐานผลลัพธ์คำสั่ง who**
 
-![SSH Who](image/ssh-who.png)
+![SSH Who](images/ssh-who.png)
 
 ---
 
