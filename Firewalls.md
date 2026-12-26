@@ -2,8 +2,8 @@
 
 ## Firewall (ไฟร์วอลล์)
 
-![Firewall 2](image/img-firewall2.jpg)
-![Firewall 1](image/img-firewall1.jpg)
+![Firewall 2](images/img-firewall2.jpg)
+![Firewall 1](images/img-firewall1.jpg)
 
 Firewall คือระบบรักษาความปลอดภัยเครือข่ายที่ทำหน้าที่ตรวจสอบและควบคุมข้อมูลที่รับเข้าและส่งออกจากเครือข่าย โดยใช้กฎความปลอดภัยที่กำหนดไว้ เพื่อป้องกันการเข้าถึงจากบุคคลหรือระบบที่ไม่ได้รับอนุญาต
 
