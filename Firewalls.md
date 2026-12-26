@@ -2,6 +2,9 @@
 
 ## Firewall (ไฟร์วอลล์)
 
+![Firewall 2](image/img-firewall2.jpg)
+![Firewall 1](image/img-firewall1.jpg)
+
 Firewall คือระบบรักษาความปลอดภัยเครือข่ายที่ทำหน้าที่ตรวจสอบและควบคุมข้อมูลที่รับเข้าและส่งออกจากเครือข่าย โดยใช้กฎความปลอดภัยที่กำหนดไว้ เพื่อป้องกันการเข้าถึงจากบุคคลหรือระบบที่ไม่ได้รับอนุญาต
 
 ### สถานที่พบเห็น
@@ -45,5 +48,5 @@ Firewall เป็นระบบรักษาความปลอดภั�
 |---|---|---|---|
 | 1 | Weerawat Boonwan | 6730200332 | [Firewall](https://weerawat-b.github.io/Firewalls), [CCTV](https://weerawat-b.github.io/Cctv) |
 | 2 | Chettha Thanawan | 6730200472 | [Firewall](https://chettha-t.github.io/Firewalls), [CCTV](https://chettha-t.github.io/Cctv) |
-| 3 | Varunyu Kambut | 6730200715 | [Firewall](https://weerawat-b.github.io/Firewalls), [CCTV](Cctv.md) |
-| 4 | Phudit Tantijirapraphakul | 6730200669 | [Firewall](https://phudit-ta.github.io/Firewalls), [CCTV](https://phudit-ta.github.io/Cctv)|
+| 3 | Varunyu Kambut | 6730200715 | [Firewall](https://varunyuofficial.github.io/Firewalls), [CCTV](https://varunyuofficial.github.io/Cctv) |
+| 4 | Phudit Tantijirapraphakul | 6730200669 | [Firewall](https://phudit-ta.github.io/Firewalls), [CCTV](https://phudit-ta.github.io/Cctv) |
